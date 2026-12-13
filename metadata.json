@@ -1,0 +1,6 @@
+{
+  "name": "OsonDoc — Reklamasiz Word (DOCX) o'quvchi",
+  "description": "Word (.docx) hujjatlarini reklamasiz, tez va qulay ochish hamda o'qish uchun zamonaviy ilova.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
